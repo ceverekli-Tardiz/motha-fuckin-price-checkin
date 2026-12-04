@@ -23,6 +23,12 @@ Raising it strands everyone below it, so it is edited deliberately and never as 
 
 ---
 
+## 0.62.1 — 2026-12-04
+
+- Armour pieces with one defence type no longer hide comparable items: the search uses the item's total Armour, Evasion or Energy Shield and stops also requiring each local roll, which was dropping listings worth tens of divines
+- Item level 85 gear now compares against item level 83 and up, so the same item at 83–84 shows up in the price
+- Sorting the listings now loads every result first, so the dearest item is really at the top
+
 ## 0.62.0 — 2026-12-04
 
 - Sort the listings: click Price, iLvl or Listed to order them cheapest or dearest first, highest item level first, or newest first — click again to flip

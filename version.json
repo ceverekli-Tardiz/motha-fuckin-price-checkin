@@ -1,10 +1,10 @@
 {
-  "version": "0.62.0",
+  "version": "0.62.1",
   "url": "https://github.com/ceverekli-Tardiz/motha-fuckin-price-checkin/releases/latest",
   "minimum_supported": "0.0.0",
   "notes": [
-    "Sort the listings: click Price, iLvl or Listed to order them cheapest or dearest first, highest item level first, or newest first — click again to flip",
-    "Prices in different currencies sort correctly, so 1 divine lands above 150 chaos",
-    "The detailed market view has the same sort buttons above its cards"
+    "Armour pieces with one defence type no longer hide comparable items: the search uses the item's total Armour, Evasion or Energy Shield and stops also requiring each local roll, which was dropping listings worth tens of divines",
+    "Item level 85 gear now compares against item level 83 and up, so the same item at 83–84 shows up in the price",
+    "Sorting the listings now loads every result first, so the dearest item is really at the top"
   ]
 }
