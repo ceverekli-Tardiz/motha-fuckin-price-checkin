@@ -23,6 +23,10 @@ Raising it strands everyone below it, so it is edited deliberately and never as 
 
 ---
 
+## 0.62.2 — 2026-12-04
+
+- When you sort the listings, a loading placeholder shows until every result has arrived, then the sorted list appears in one go instead of reshuffling as pages land
+
 ## 0.62.1 — 2026-12-04
 
 - Armour pieces with one defence type no longer hide comparable items: the search uses the item's total Armour, Evasion or Energy Shield and stops also requiring each local roll, which was dropping listings worth tens of divines
