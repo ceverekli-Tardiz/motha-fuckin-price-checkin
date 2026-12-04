@@ -1,9 +1,9 @@
 {
-  "version": "0.63.0",
+  "version": "0.64.0",
   "url": "https://github.com/ceverekli-Tardiz/motha-fuckin-price-checkin/releases/latest",
   "minimum_supported": "0.0.0",
   "notes": [
-    "White weapons, armour and jewellery are now priced as crafting bases: the search includes magic, rare and unidentified items of the same base and item level, since one Orb of Scouring makes them the same white — an ilvl-85 Cutlass now reads 2-5 chaos instead of 10-25",
-    "The Item Genome panel stays hidden when the item has nothing to read in it, such as a white base with a fixed implicit"
+    "New \"Craft base\" button for fractured and influenced gear: prices the item as a crafting base — same base, item level, influence and fractured mods, any rarity — so you can see its floor next to its finished-item price",
+    "Influenced white bases (Shaper, Elder, Conqueror) are now priced against every scourable item of the same base and influence, like plain whites"
   ]
 }
