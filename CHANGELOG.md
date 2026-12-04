@@ -23,6 +23,12 @@ Raising it strands everyone below it, so it is edited deliberately and never as 
 
 ---
 
+## 0.62.0 — 2026-12-04
+
+- Sort the listings: click Price, iLvl or Listed to order them cheapest or dearest first, highest item level first, or newest first — click again to flip
+- Prices in different currencies sort correctly, so 1 divine lands above 150 chaos
+- The detailed market view has the same sort buttons above its cards
+
 ## 0.61.0 — 2026-12-04
 
 - PoE2: armour pieces with flat Evasion, Energy Shield or Armour, and gloves, helmets, rings and amulets with Accuracy or Attack Speed, now find their real comparables. Before, those mods searched the wrong stat and found nothing, so the price fell back to a much rougher match.
