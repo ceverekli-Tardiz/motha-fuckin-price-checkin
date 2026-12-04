@@ -23,6 +23,13 @@ Raising it strands everyone below it, so it is edited deliberately and never as 
 
 ---
 
+## 0.61.0 — 2026-12-04
+
+- PoE2: armour pieces with flat Evasion, Energy Shield or Armour, and gloves, helmets, rings and amulets with Accuracy or Attack Speed, now find their real comparables. Before, those mods searched the wrong stat and found nothing, so the price fell back to a much rougher match.
+- PoE2: Talismans, Charms, Life and Mana Flasks, Tablets and Relics are now priced against their own kind. A rare Talisman used to be compared with every item carrying the same mods.
+- PoE2: Charms with a Duration suffix find comparables again, and Tablets are matched on their remaining uses and their type (Ritual, Breach, ...).
+- Ready for the PoE2 1.0 launch: new bases and uniques from the live trade site are picked up the same day.
+
 ## 0.60.2 — 2026-11-23
 
 - Uniques no longer show the item insight card: it judged unique rolls against rare-item tiers and could call a perfect roll "low rolls". The roll quality bar under the price is the score to trust.
