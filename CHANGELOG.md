@@ -23,6 +23,10 @@ Raising it strands everyone below it, so it is edited deliberately and never as 
 
 ---
 
+## 0.62.3 — 2026-12-05
+
+- Weapon DPS on the item card now shows the weapon's real number at 20% quality (a white Cutlass reads 62, it showed 61.1)
+
 ## 0.62.2 — 2026-12-04
 
 - When you sort the listings, a loading placeholder shows until every result has arrived, then the sorted list appears in one go instead of reshuffling as pages land
