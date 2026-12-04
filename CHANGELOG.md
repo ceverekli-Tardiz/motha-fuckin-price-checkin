@@ -23,6 +23,11 @@ Raising it strands everyone below it, so it is edited deliberately and never as 
 
 ---
 
+## 0.63.0 — 2026-12-05
+
+- White weapons, armour and jewellery are now priced as crafting bases: the search includes magic, rare and unidentified items of the same base and item level, since one Orb of Scouring makes them the same white — an ilvl-85 Cutlass now reads 2-5 chaos instead of 10-25
+- The Item Genome panel stays hidden when the item has nothing to read in it, such as a white base with a fixed implicit
+
 ## 0.62.3 — 2026-12-05
 
 - Weapon DPS on the item card now shows the weapon's real number at 20% quality (a white Cutlass reads 62, it showed 61.1)
