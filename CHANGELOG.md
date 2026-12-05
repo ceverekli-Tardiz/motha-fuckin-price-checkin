@@ -23,6 +23,11 @@ Raising it strands everyone below it, so it is edited deliberately and never as 
 
 ---
 
+## 0.65.1 — 2026-12-05
+
+- The challenge search box now sits front and centre at the top of the League Challenges tab, bigger and gold-edged, with the match count inside it and a × to clear.
+- The cursor lands in the search box as soon as you open the tab, so you can start typing straight away.
+
 ## 0.65.0 — 2026-12-05
 
 - The League Challenges tab has a search box: type "map", "delirium" or "boss" and only the challenges that mention it stay on screen, in the same groups.
