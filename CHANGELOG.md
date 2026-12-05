@@ -23,6 +23,12 @@ Raising it strands everyone below it, so it is edited deliberately and never as 
 
 ---
 
+## 0.65.0 — 2026-12-05
+
+- The League Challenges tab has a search box: type "map", "delirium" or "boss" and only the challenges that mention it stay on screen, in the same groups.
+- When only some steps of a challenge match, the card shows just those steps and says how many it left out.
+- Press Escape in the search box to clear it.
+
 ## 0.64.0 — 2026-12-05
 
 - New "Craft base" button for fractured and influenced gear: prices the item as a crafting base — same base, item level, influence and fractured mods, any rarity — so you can see its floor next to its finished-item price

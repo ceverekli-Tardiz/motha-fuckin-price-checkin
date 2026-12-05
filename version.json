@@ -1,9 +1,10 @@
 {
-  "version": "0.64.0",
+  "version": "0.65.0",
   "url": "https://github.com/ceverekli-Tardiz/motha-fuckin-price-checkin/releases/latest",
   "minimum_supported": "0.0.0",
   "notes": [
-    "New \"Craft base\" button for fractured and influenced gear: prices the item as a crafting base — same base, item level, influence and fractured mods, any rarity — so you can see its floor next to its finished-item price",
-    "Influenced white bases (Shaper, Elder, Conqueror) are now priced against every scourable item of the same base and influence, like plain whites"
+    "The League Challenges tab has a search box: type \"map\", \"delirium\" or \"boss\" and only the challenges that mention it stay on screen, in the same groups.",
+    "When only some steps of a challenge match, the card shows just those steps and says how many it left out.",
+    "Press Escape in the search box to clear it."
   ]
 }
