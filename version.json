@@ -1,9 +1,10 @@
 {
-  "version": "0.65.1",
+  "version": "0.65.2",
   "url": "https://github.com/ceverekli-Tardiz/motha-fuckin-price-checkin/releases/latest",
   "minimum_supported": "0.0.0",
   "notes": [
-    "The challenge search box now sits front and centre at the top of the League Challenges tab, bigger and gold-edged, with the match count inside it and a × to clear.",
-    "The cursor lands in the search box as soon as you open the tab, so you can start typing straight away."
+    "Path of Exile 2 1.0 adds Turkish as a game language: if the game is not in English, the price check now says so in plain words instead of running a meaningless search. Keep the game in English for price checks.",
+    "PoE2 items with fractured modifiers now show the Fractured badge on the card, like PoE1 items do.",
+    "PoE2 1.0 preparation: shields of the three new shield classes and the Shadow's traps are recognised instead of being treated as unknown items."
   ]
 }

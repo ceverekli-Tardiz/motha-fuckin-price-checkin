@@ -23,6 +23,12 @@ Raising it strands everyone below it, so it is edited deliberately and never as 
 
 ---
 
+## 0.65.2 — 2026-12-08
+
+- Path of Exile 2 1.0 adds Turkish as a game language: if the game is not in English, the price check now says so in plain words instead of running a meaningless search. Keep the game in English for price checks.
+- PoE2 items with fractured modifiers now show the Fractured badge on the card, like PoE1 items do.
+- PoE2 1.0 preparation: shields of the three new shield classes and the Shadow's traps are recognised instead of being treated as unknown items.
+
 ## 0.65.1 — 2026-12-05
 
 - The challenge search box now sits front and centre at the top of the League Challenges tab, bigger and gold-edged, with the match count inside it and a × to clear.
