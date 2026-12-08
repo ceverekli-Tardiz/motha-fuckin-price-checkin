@@ -23,6 +23,12 @@ Raising it strands everyone below it, so it is edited deliberately and never as 
 
 ---
 
+## 0.66.0 — 2026-12-08
+
+- When a new league starts and you are on Standard or Hardcore, the app now moves to the new league by itself the next time it starts, and tells you it did. No more pricing against Standard on launch day without noticing.
+- If you go back to Standard by hand, it stays there — you are only moved once per new league.
+- Works for both Path of Exile and Path of Exile 2; a league that has ended is still replaced automatically, as before.
+
 ## 0.65.2 — 2026-12-08
 
 - Path of Exile 2 1.0 adds Turkish as a game language: if the game is not in English, the price check now says so in plain words instead of running a meaningless search. Keep the game in English for price checks.
