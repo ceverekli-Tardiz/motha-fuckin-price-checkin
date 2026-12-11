@@ -23,6 +23,23 @@ Raising it strands everyone below it, so it is edited deliberately and never as 
 
 ---
 
+## 0.69.0 — 2026-12-11
+
+- Path of Exile 2 1.0 is here: 168 reworded mods and 38 new bases and uniques (Molten Tenet, The Biting Gale, Horns of Brynden and more) are recognised on day one.
+- Traps, the new 1.0 item class, now price against other traps instead of against every item that shares a mod.
+- The new critical hit chance suffix on 1.0 weapons is compared with weapons, not with rings and amulets.
+
+## 0.68.0 — 2026-12-11
+
+- The chat-bot rate lookup now works for Path of Exile 1 too: it answers for whichever game the app is set to, priced in chaos for PoE1 and in exalted for PoE2.
+- PoE1 rates are the same ones the currency converter shows, so the bot and the app never disagree.
+
+## 0.67.0 — 2026-12-11
+
+- For streamers: a chat bot running on your own PC can now ask the app for live Currency Exchange rates (Divine, Exalted, Chaos and a few more), so `!price divine` in chat answers with the same rate the in-game exchange shows.
+- Off by default and reachable from your own computer only — turn it on in Settings if you want it.
+- Chat spam cannot cost you anything: answers come from a short cache, at most one exchange read per currency every few minutes.
+
 ## 0.66.0 — 2026-12-08
 
 - When a new league starts and you are on Standard or Hardcore, the app now moves to the new league by itself the next time it starts, and tells you it did. No more pricing against Standard on launch day without noticing.

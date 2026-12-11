@@ -1,10 +1,10 @@
 {
-  "version": "0.66.0",
+  "version": "0.69.0",
   "url": "https://github.com/ceverekli-Tardiz/motha-fuckin-price-checkin/releases/latest",
   "minimum_supported": "0.0.0",
   "notes": [
-    "When a new league starts and you are on Standard or Hardcore, the app now moves to the new league by itself the next time it starts, and tells you it did. No more pricing against Standard on launch day without noticing.",
-    "If you go back to Standard by hand, it stays there — you are only moved once per new league.",
-    "Works for both Path of Exile and Path of Exile 2; a league that has ended is still replaced automatically, as before."
+    "Path of Exile 2 1.0 is here: 168 reworded mods and 38 new bases and uniques (Molten Tenet, The Biting Gale, Horns of Brynden and more) are recognised on day one.",
+    "Traps, the new 1.0 item class, now price against other traps instead of against every item that shares a mod.",
+    "The new critical hit chance suffix on 1.0 weapons is compared with weapons, not with rings and amulets."
   ]
 }
