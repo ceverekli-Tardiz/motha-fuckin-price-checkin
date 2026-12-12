@@ -23,6 +23,11 @@ Raising it strands everyone below it, so it is edited deliberately and never as 
 
 ---
 
+## 0.69.1 — 2026-12-12
+
+- Traps with attack speed or critical hit chance now find their comparables — before this they searched the ring-and-amulet version of the mod and came back empty.
+- A second wave of Path of Exile 2 1.0 data: 449 reworded mods and 146 new bases and uniques, including every trap base.
+
 ## 0.69.0 — 2026-12-11
 
 - Path of Exile 2 1.0 is here: 168 reworded mods and 38 new bases and uniques (Molten Tenet, The Biting Gale, Horns of Brynden and more) are recognised on day one.

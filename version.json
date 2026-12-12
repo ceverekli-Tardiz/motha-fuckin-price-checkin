@@ -1,10 +1,9 @@
 {
-  "version": "0.69.0",
+  "version": "0.69.1",
   "url": "https://github.com/ceverekli-Tardiz/motha-fuckin-price-checkin/releases/latest",
   "minimum_supported": "0.0.0",
   "notes": [
-    "Path of Exile 2 1.0 is here: 168 reworded mods and 38 new bases and uniques (Molten Tenet, The Biting Gale, Horns of Brynden and more) are recognised on day one.",
-    "Traps, the new 1.0 item class, now price against other traps instead of against every item that shares a mod.",
-    "The new critical hit chance suffix on 1.0 weapons is compared with weapons, not with rings and amulets."
+    "Traps with attack speed or critical hit chance now find their comparables — before this they searched the ring-and-amulet version of the mod and came back empty.",
+    "A second wave of Path of Exile 2 1.0 data: 449 reworded mods and 146 new bases and uniques, including every trap base."
   ]
 }
