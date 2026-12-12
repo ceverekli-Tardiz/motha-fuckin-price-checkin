@@ -23,6 +23,11 @@ Raising it strands everyone below it, so it is edited deliberately and never as 
 
 ---
 
+## 0.69.2 — 2026-12-12
+
+- More Path of Exile 2 1.0 data as the trade site keeps filling in: 464 reworded mods and 162 new bases and uniques are now recognised.
+- Checked against real day-one items: Crest Shields, traps, bucklers and the new two-handed swords all price against the right market.
+
 ## 0.69.1 — 2026-12-12
 
 - Traps with attack speed or critical hit chance now find their comparables — before this they searched the ring-and-amulet version of the mod and came back empty.
