@@ -1,9 +1,9 @@
 {
-  "version": "0.69.3",
+  "version": "0.69.4",
   "url": "https://github.com/ceverekli-Tardiz/motha-fuckin-price-checkin/releases/latest",
   "minimum_supported": "0.0.0",
   "notes": [
-    "Runes, soul cores and their Bonded effects now show their Path of Exile 2 1.0 values on the item card.",
-    "Mod tiers, item bases and distilled-emotion jewel mods are updated to 1.0, so tier badges match what the game rolls now."
+    "An item carrying an Upgrading Forgemark is no longer compared only against other forgemarked items — the mark shows on the card but is never ticked by default.",
+    "When two of an item's modifiers grant the same stat (40% and 21% increased Physical Damage), they now search as one total (61%), the way the trade site lists it."
   ]
 }

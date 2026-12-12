@@ -23,6 +23,11 @@ Raising it strands everyone below it, so it is edited deliberately and never as 
 
 ---
 
+## 0.69.4 — 2026-12-12
+
+- An item carrying an Upgrading Forgemark is no longer compared only against other forgemarked items — the mark shows on the card but is never ticked by default.
+- When two of an item's modifiers grant the same stat (40% and 21% increased Physical Damage), they now search as one total (61%), the way the trade site lists it.
+
 ## 0.69.3 — 2026-12-12
 
 - Runes, soul cores and their Bonded effects now show their Path of Exile 2 1.0 values on the item card.
