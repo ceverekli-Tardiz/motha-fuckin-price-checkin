@@ -23,6 +23,10 @@ Raising it strands everyone below it, so it is edited deliberately and never as 
 
 ---
 
+## 0.69.5 — 2026-12-12
+
+- Path of Exile 2 daggers now search on their physical DPS by default — in 1.0 they are an attack weapon, and a rare dagger used to be compared against every dagger on the market.
+
 ## 0.69.4 — 2026-12-12
 
 - An item carrying an Upgrading Forgemark is no longer compared only against other forgemarked items — the mark shows on the card but is never ticked by default.
