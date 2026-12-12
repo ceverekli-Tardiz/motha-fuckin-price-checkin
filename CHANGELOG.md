@@ -23,6 +23,11 @@ Raising it strands everyone below it, so it is edited deliberately and never as 
 
 ---
 
+## 0.69.3 — 2026-12-12
+
+- Runes, soul cores and their Bonded effects now show their Path of Exile 2 1.0 values on the item card.
+- Mod tiers, item bases and distilled-emotion jewel mods are updated to 1.0, so tier badges match what the game rolls now.
+
 ## 0.69.2 — 2026-12-12
 
 - More Path of Exile 2 1.0 data as the trade site keeps filling in: 464 reworded mods and 162 new bases and uniques are now recognised.
