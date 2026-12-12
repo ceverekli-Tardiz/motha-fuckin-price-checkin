@@ -23,6 +23,10 @@ Raising it strands everyone below it, so it is edited deliberately and never as 
 
 ---
 
+## 0.69.7 — 2026-12-12
+
+- Forgemark materials (Crimson Leather, Iron, Copper and Silver, Hides, Gold, Bloodvials) now show their Currency Exchange value — on day one the trade site asked over three times the exchange rate for them.
+
 ## 0.69.6 — 2026-12-12
 
 - Path of Exile 2: another 125 reworded or brand-new 1.0 modifiers are now recognised and searched, so fewer lines on a new item show up greyed out.

@@ -1,9 +1,8 @@
 {
-  "version": "0.69.6",
+  "version": "0.69.7",
   "url": "https://github.com/ceverekli-Tardiz/motha-fuckin-price-checkin/releases/latest",
   "minimum_supported": "0.0.0",
   "notes": [
-    "Path of Exile 2: another 125 reworded or brand-new 1.0 modifiers are now recognised and searched, so fewer lines on a new item show up greyed out.",
-    "About 90 more 1.0 bases and uniques (Kaom's Roots, Seven-League Step, Aegis Aurora and more) are now known by name."
+    "Forgemark materials (Crimson Leather, Iron, Copper and Silver, Hides, Gold, Bloodvials) now show their Currency Exchange value — on day one the trade site asked over three times the exchange rate for them."
   ]
 }
