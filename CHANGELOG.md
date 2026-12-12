@@ -23,6 +23,11 @@ Raising it strands everyone below it, so it is edited deliberately and never as 
 
 ---
 
+## 0.69.6 — 2026-12-12
+
+- Path of Exile 2: another 125 reworded or brand-new 1.0 modifiers are now recognised and searched, so fewer lines on a new item show up greyed out.
+- About 90 more 1.0 bases and uniques (Kaom's Roots, Seven-League Step, Aegis Aurora and more) are now known by name.
+
 ## 0.69.5 — 2026-12-12
 
 - Path of Exile 2 daggers now search on their physical DPS by default — in 1.0 they are an attack weapon, and a rare dagger used to be compared against every dagger on the market.
