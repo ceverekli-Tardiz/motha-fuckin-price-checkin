@@ -23,6 +23,12 @@ Raising it strands everyone below it, so it is edited deliberately and never as 
 
 ---
 
+## 0.69.8 — 2026-12-12
+
+- Path of Exile 2: a rare staff or focus with "more Spell Damage" now finds its comparables — the search used the wand's version of the mod and came back empty.
+- Jewels with "Recover % of maximum Mana on Kill" are now priced against real listings instead of nothing.
+- About 50 more modifiers that 1.0 moved onto gear (for example "chance to gain an additional Endurance Charge") can now be ticked; before, only their rune version was known.
+
 ## 0.69.7 — 2026-12-12
 
 - Forgemark materials (Crimson Leather, Iron, Copper and Silver, Hides, Gold, Bloodvials) now show their Currency Exchange value — on day one the trade site asked over three times the exchange rate for them.
