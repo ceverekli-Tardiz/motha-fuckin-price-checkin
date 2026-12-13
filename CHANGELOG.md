@@ -23,6 +23,10 @@ Raising it strands everyone below it, so it is edited deliberately and never as 
 
 ---
 
+## 0.69.9 — 2026-12-13
+
+- Checking a Path of Exile 2 item (a Talisman, Trap, Crossbow…) while the app is set to Path of Exile 1 now says so plainly — "wrong game selected, switch Game in Settings" — instead of a bare search error.
+
 ## 0.69.8 — 2026-12-12
 
 - Path of Exile 2: a rare staff or focus with "more Spell Damage" now finds its comparables — the search used the wand's version of the mod and came back empty.
