@@ -23,6 +23,10 @@ Raising it strands everyone below it, so it is edited deliberately and never as 
 
 ---
 
+## 0.70.1 — 2026-12-17
+
+- Tier numbers are smaller and line up properly, and each one says P or S again (P6, S3) so you can tell prefixes from suffixes at a glance.
+
 ## 0.70.0 — 2026-12-17
 
 - The preview of a seller's item now shows each modifier's tier and how well it rolled, the same way your own item does.

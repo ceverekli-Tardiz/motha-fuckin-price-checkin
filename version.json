@@ -1,10 +1,8 @@
 {
-  "version": "0.70.0",
+  "version": "0.70.1",
   "url": "https://github.com/ceverekli-Tardiz/motha-fuckin-price-checkin/releases/latest",
   "minimum_supported": "0.0.0",
   "notes": [
-    "The preview of a seller's item now shows each modifier's tier and how well it rolled, the same way your own item does.",
-    "Tiers are easier to read: one big number per modifier (gold when it is tier 1), a small coloured roll percentage, and a thin bar that is violet for prefixes and teal for suffixes.",
-    "When two modifiers add up to the same stat, each line now shows its own tier instead of both showing the same one."
+    "Tier numbers are smaller and line up properly, and each one says P or S again (P6, S3) so you can tell prefixes from suffixes at a glance."
   ]
 }
