@@ -1,8 +1,8 @@
 {
-  "version": "0.70.1",
+  "version": "0.70.2",
   "url": "https://github.com/ceverekli-Tardiz/motha-fuckin-price-checkin/releases/latest",
   "minimum_supported": "0.0.0",
   "notes": [
-    "Tier numbers are smaller and line up properly, and each one says P or S again (P6, S3) so you can tell prefixes from suffixes at a glance."
+    "Tier marks are calmer: P6 or S3 is now a single colour, violet for prefixes and teal for suffixes. Only the roll percentage is colour-graded."
   ]
 }

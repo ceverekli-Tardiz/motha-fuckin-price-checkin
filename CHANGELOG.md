@@ -23,6 +23,10 @@ Raising it strands everyone below it, so it is edited deliberately and never as 
 
 ---
 
+## 0.70.2 — 2026-12-17
+
+- Tier marks are calmer: P6 or S3 is now a single colour, violet for prefixes and teal for suffixes. Only the roll percentage is colour-graded.
+
 ## 0.70.1 — 2026-12-17
 
 - Tier numbers are smaller and line up properly, and each one says P or S again (P6, S3) so you can tell prefixes from suffixes at a glance.
