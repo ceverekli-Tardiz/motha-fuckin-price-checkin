@@ -23,6 +23,12 @@ Raising it strands everyone below it, so it is edited deliberately and never as 
 
 ---
 
+## 0.70.0 — 2026-12-17
+
+- The preview of a seller's item now shows each modifier's tier and how well it rolled, the same way your own item does.
+- Tiers are easier to read: one big number per modifier (gold when it is tier 1), a small coloured roll percentage, and a thin bar that is violet for prefixes and teal for suffixes.
+- When two modifiers add up to the same stat, each line now shows its own tier instead of both showing the same one.
+
 ## 0.69.9 — 2026-12-13
 
 - Checking a Path of Exile 2 item (a Talisman, Trap, Crossbow…) while the app is set to Path of Exile 1 now says so plainly — "wrong game selected, switch Game in Settings" — instead of a bare search error.
