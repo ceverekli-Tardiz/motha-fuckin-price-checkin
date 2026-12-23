@@ -1,10 +1,8 @@
 {
-  "version": "0.74.1",
+  "version": "0.74.2",
   "url": "https://github.com/ceverekli-Tardiz/motha-fuckin-price-checkin/releases/latest",
   "minimum_supported": "0.0.0",
   "notes": [
-    "Skill and support gems on the Expedition reward list have prices again. In the new league they were all blank.",
-    "Gem prices take about five minutes to fill in the first time you start the app in a league, then refresh at most once a day.",
-    "If gem prices can't be measured, the list says so and the app tries again by itself."
+    "The price badges next to two-line gem rewards now sit beside their own row. They could land between two rows."
   ]
 }

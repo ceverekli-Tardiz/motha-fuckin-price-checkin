@@ -23,6 +23,10 @@ Raising it strands everyone below it, so it is edited deliberately and never as 
 
 ---
 
+## 0.74.2 — 2026-12-23
+
+- The price badges next to two-line gem rewards now sit beside their own row. They could land between two rows.
+
 ## 0.74.1 — 2026-12-23
 
 - Skill and support gems on the Expedition reward list have prices again. In the new league they were all blank.
