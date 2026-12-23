@@ -23,6 +23,12 @@ Raising it strands everyone below it, so it is edited deliberately and never as 
 
 ---
 
+## 0.74.3 — 2026-12-23
+
+- The currency converter no longer trusts a Currency Exchange full of joke orders. It showed a divine far below its real rate; now it uses poe.ninja when that happens, and says so.
+- The same fix covers the rates behind My market and the ones a chat bot reads from the app.
+- In PoE2 the "1 divine =" lines under the converter now show the right chaos and exalted amounts.
+
 ## 0.74.2 — 2026-12-23
 
 - The price badges next to two-line gem rewards now sit beside their own row. They could land between two rows.
