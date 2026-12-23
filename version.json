@@ -1,10 +1,8 @@
 {
-  "version": "0.76.0",
+  "version": "0.76.1",
   "url": "https://github.com/ceverekli-Tardiz/motha-fuckin-price-checkin/releases/latest",
   "minimum_supported": "0.0.0",
   "notes": [
-    "PoE2: map history now shows the XP every map gave you, green when you gained and red when you lost, with your deaths right under it.",
-    "Map history is easier to read: bigger text, one solid row per map and fewer columns. Portals sit under the time and the map level under its name.",
-    "XP is read from the XP bar on your screen when you are back in your hideout. It needs the game on a 2560x1440 main screen, and you can switch it off with Track XP."
+    "PoE2 Expedition: the price badges and the price list disappear in under a second when you close the game's reward window, instead of lingering for two or three."
   ]
 }

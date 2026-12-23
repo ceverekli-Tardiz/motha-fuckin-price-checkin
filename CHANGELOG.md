@@ -23,6 +23,10 @@ Raising it strands everyone below it, so it is edited deliberately and never as 
 
 ---
 
+## 0.76.1 — 2026-12-23
+
+- PoE2 Expedition: the price badges and the price list disappear in under a second when you close the game's reward window, instead of lingering for two or three.
+
 ## 0.76.0 — 2026-12-23
 
 - PoE2: map history now shows the XP every map gave you, green when you gained and red when you lost, with your deaths right under it.
