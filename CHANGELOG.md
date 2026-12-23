@@ -23,6 +23,10 @@ Raising it strands everyone below it, so it is edited deliberately and never as 
 
 ---
 
+## 0.75.1 — 2026-12-23
+
+- PoE2 Expedition: the price badges and the price list no longer blink on and off when the reward list is long.
+
 ## 0.75.0 — 2026-12-23
 
 - PoE2: Home now shows what each map earned you. Drop your loot in your public special tabs, leave the hideout, and the gain appears next to the map, item by item.

@@ -1,10 +1,8 @@
 {
-  "version": "0.75.0",
+  "version": "0.75.1",
   "url": "https://github.com/ceverekli-Tardiz/motha-fuckin-price-checkin/releases/latest",
   "minimum_supported": "0.0.0",
   "notes": [
-    "PoE2: Home now shows what each map earned you. Drop your loot in your public special tabs, leave the hideout, and the gain appears next to the map, item by item.",
-    "New Gain and Gain per hour numbers for the session, and the average gain of every map you run.",
-    "Maps you empty together show one shared total instead of a made-up split."
+    "PoE2 Expedition: the price badges and the price list no longer blink on and off when the reward list is long."
   ]
 }
