@@ -1,10 +1,10 @@
 {
-  "version": "0.71.0",
+  "version": "0.72.0",
   "url": "https://github.com/ceverekli-Tardiz/motha-fuckin-price-checkin/releases/latest",
   "minimum_supported": "0.0.0",
   "notes": [
-    "The Stash Tracker now works in Path of Exile 2: total value, a breakdown per tab, prices per item and value over time, in divines and exalts.",
-    "It reads your special tabs (Currency, Essence, Delirium, Runes, Uncut Gems and more). A setup screen gives you the exact name to copy onto each tab.",
-    "Refreshing does not use up your price-check searches."
+    "Expedition rewards: press your price-check hotkey with the mouse over the Runeshape Combinations window to see every reward priced in one list.",
+    "Rewards that come in a stack now show price × count = total, and the star marks the most valuable reward by its total.",
+    "The list follows the game's order. One button sorts it from most to least expensive."
   ]
 }

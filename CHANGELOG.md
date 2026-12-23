@@ -23,6 +23,13 @@ Raising it strands everyone below it, so it is edited deliberately and never as 
 
 ---
 
+## 0.72.0 — 2026-12-23
+
+- Expedition rewards: press your price-check hotkey with the mouse over the Runeshape Combinations window to see every reward priced in one list.
+- Rewards that come in a stack now show price × count = total, and the star marks the most valuable reward by its total.
+- The list follows the game's order. One button sorts it from most to least expensive.
+- Expedition prices refresh while the app is open, and gem prices for a new league appear without a restart.
+
 ## 0.71.0 — 2026-12-23
 
 - The Stash Tracker now works in Path of Exile 2: total value, a breakdown per tab, prices per item and value over time, in divines and exalts.
