@@ -23,6 +23,14 @@ Raising it strands everyone below it, so it is edited deliberately and never as 
 
 ---
 
+## 0.74.0 — 2026-12-23
+
+- The price badges next to the Expedition rewards are back. They had been invisible.
+- When another window covers part of the reward list, the hidden rows say "Couldn't read this row" instead of showing scraps of text.
+- An Uncut Spirit Gem with no level now shows a price range in maps of level 80 and up, from its cheapest to its dearest level.
+- Reward counts such as "3x" are no longer lost on a dark screen.
+- Long reward names fit in the list.
+
 ## 0.73.1 — 2026-12-23
 
 - Drag the Expedition reward list anywhere by its title. It opens in the same place next time.
