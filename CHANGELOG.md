@@ -23,6 +23,13 @@ Raising it strands everyone below it, so it is edited deliberately and never as 
 
 ---
 
+## 0.75.0 — 2026-12-23
+
+- PoE2: Home now shows what each map earned you. Drop your loot in your public special tabs, leave the hideout, and the gain appears next to the map, item by item.
+- New Gain and Gain per hour numbers for the session, and the average gain of every map you run.
+- Maps you empty together show one shared total instead of a made-up split.
+- AFK time is now recognised and no longer counts as map time, in both games.
+
 ## 0.74.3 — 2026-12-23
 
 - The currency converter no longer trusts a Currency Exchange full of joke orders. It showed a divine far below its real rate; now it uses poe.ninja when that happens, and says so.

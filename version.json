@@ -1,10 +1,10 @@
 {
-  "version": "0.74.3",
+  "version": "0.75.0",
   "url": "https://github.com/ceverekli-Tardiz/motha-fuckin-price-checkin/releases/latest",
   "minimum_supported": "0.0.0",
   "notes": [
-    "The currency converter no longer trusts a Currency Exchange full of joke orders. It showed a divine far below its real rate; now it uses poe.ninja when that happens, and says so.",
-    "The same fix covers the rates behind My market and the ones a chat bot reads from the app.",
-    "In PoE2 the \"1 divine =\" lines under the converter now show the right chaos and exalted amounts."
+    "PoE2: Home now shows what each map earned you. Drop your loot in your public special tabs, leave the hideout, and the gain appears next to the map, item by item.",
+    "New Gain and Gain per hour numbers for the session, and the average gain of every map you run.",
+    "Maps you empty together show one shared total instead of a made-up split."
   ]
 }
