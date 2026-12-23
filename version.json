@@ -1,10 +1,10 @@
 {
-  "version": "0.74.0",
+  "version": "0.74.1",
   "url": "https://github.com/ceverekli-Tardiz/motha-fuckin-price-checkin/releases/latest",
   "minimum_supported": "0.0.0",
   "notes": [
-    "The price badges next to the Expedition rewards are back. They had been invisible.",
-    "When another window covers part of the reward list, the hidden rows say \"Couldn't read this row\" instead of showing scraps of text.",
-    "An Uncut Spirit Gem with no level now shows a price range in maps of level 80 and up, from its cheapest to its dearest level."
+    "Skill and support gems on the Expedition reward list have prices again. In the new league they were all blank.",
+    "Gem prices take about five minutes to fill in the first time you start the app in a league, then refresh at most once a day.",
+    "If gem prices can't be measured, the list says so and the app tries again by itself."
   ]
 }

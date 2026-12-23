@@ -23,6 +23,12 @@ Raising it strands everyone below it, so it is edited deliberately and never as 
 
 ---
 
+## 0.74.1 — 2026-12-23
+
+- Skill and support gems on the Expedition reward list have prices again. In the new league they were all blank.
+- Gem prices take about five minutes to fill in the first time you start the app in a league, then refresh at most once a day.
+- If gem prices can't be measured, the list says so and the app tries again by itself.
+
 ## 0.74.0 — 2026-12-23
 
 - The price badges next to the Expedition rewards are back. They had been invisible.
