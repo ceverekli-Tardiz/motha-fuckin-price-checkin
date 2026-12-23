@@ -1,10 +1,10 @@
 {
-  "version": "0.73.0",
+  "version": "0.73.1",
   "url": "https://github.com/ceverekli-Tardiz/motha-fuckin-price-checkin/releases/latest",
   "minimum_supported": "0.0.0",
   "notes": [
-    "New Home tab, for both games: your character with its ascendancy art, where you are right now, and how this session's time splits between maps, side areas and hideout.",
-    "Map history: every map you have run, with time, deaths, portals used and side areas such as Abyssal Depths. Your older maps are there from the first launch.",
-    "See your average time and deaths for each map, plus maps per hour for the session."
+    "Drag the Expedition reward list anywhere by its title. It opens in the same place next time.",
+    "The list is dark now, with larger currency icons that are easy to tell apart.",
+    "Click the Price column to sort: most expensive first, cheapest first, then back to the game's order."
   ]
 }

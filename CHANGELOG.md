@@ -23,6 +23,13 @@ Raising it strands everyone below it, so it is edited deliberately and never as 
 
 ---
 
+## 0.73.1 — 2026-12-23
+
+- Drag the Expedition reward list anywhere by its title. It opens in the same place next time.
+- The list is dark now, with larger currency icons that are easy to tell apart.
+- Click the Price column to sort: most expensive first, cheapest first, then back to the game's order.
+- Prices in the list show two decimals, so the unit price times the count adds up.
+
 ## 0.73.0 — 2026-12-23
 
 - New Home tab, for both games: your character with its ascendancy art, where you are right now, and how this session's time splits between maps, side areas and hideout.
