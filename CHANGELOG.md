@@ -23,6 +23,12 @@ Raising it strands everyone below it, so it is edited deliberately and never as 
 
 ---
 
+## 0.73.0 — 2026-12-23
+
+- New Home tab, for both games: your character with its ascendancy art, where you are right now, and how this session's time splits between maps, side areas and hideout.
+- Map history: every map you have run, with time, deaths, portals used and side areas such as Abyssal Depths. Your older maps are there from the first launch.
+- See your average time and deaths for each map, plus maps per hour for the session.
+
 ## 0.72.0 — 2026-12-23
 
 - Expedition rewards: press your price-check hotkey with the mouse over the Runeshape Combinations window to see every reward priced in one list.
