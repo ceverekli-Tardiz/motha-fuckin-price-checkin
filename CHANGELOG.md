@@ -23,6 +23,12 @@ Raising it strands everyone below it, so it is edited deliberately and never as 
 
 ---
 
+## 0.76.0 — 2026-12-23
+
+- PoE2: map history now shows the XP every map gave you, green when you gained and red when you lost, with your deaths right under it.
+- Map history is easier to read: bigger text, one solid row per map and fewer columns. Portals sit under the time and the map level under its name.
+- XP is read from the XP bar on your screen when you are back in your hideout. It needs the game on a 2560x1440 main screen, and you can switch it off with Track XP.
+
 ## 0.75.1 — 2026-12-23
 
 - PoE2 Expedition: the price badges and the price list no longer blink on and off when the reward list is long.
