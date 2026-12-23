@@ -23,6 +23,12 @@ Raising it strands everyone below it, so it is edited deliberately and never as 
 
 ---
 
+## 0.71.0 — 2026-12-23
+
+- The Stash Tracker now works in Path of Exile 2: total value, a breakdown per tab, prices per item and value over time, in divines and exalts.
+- It reads your special tabs (Currency, Essence, Delirium, Runes, Uncut Gems and more). A setup screen gives you the exact name to copy onto each tab.
+- Refreshing does not use up your price-check searches.
+
 ## 0.70.2 — 2026-12-17
 
 - Tier marks are calmer: P6 or S3 is now a single colour, violet for prefixes and teal for suffixes. Only the roll percentage is colour-graded.
