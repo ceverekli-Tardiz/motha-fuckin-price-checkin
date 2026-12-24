@@ -23,6 +23,13 @@ Raising it strands everyone below it, so it is edited deliberately and never as 
 
 ---
 
+## 0.77.0 — 2026-12-24
+
+- PoE2: map history now shows the gold each map gave you, right under its gain, plus the total for your session and the average for every map.
+- Gold is read from the number under your inventory whenever you open it in your hideout. Gold you spend while the inventory is open is not taken off a map.
+- It needs the game on a 2560x1440 main screen and turns on and off together with Track gain.
+- A map you were already in when XP tracking started no longer shows a partial XP number.
+
 ## 0.76.1 — 2026-12-23
 
 - PoE2 Expedition: the price badges and the price list disappear in under a second when you close the game's reward window, instead of lingering for two or three.

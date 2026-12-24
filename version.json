@@ -1,8 +1,10 @@
 {
-  "version": "0.76.1",
+  "version": "0.77.0",
   "url": "https://github.com/ceverekli-Tardiz/motha-fuckin-price-checkin/releases/latest",
   "minimum_supported": "0.0.0",
   "notes": [
-    "PoE2 Expedition: the price badges and the price list disappear in under a second when you close the game's reward window, instead of lingering for two or three."
+    "PoE2: map history now shows the gold each map gave you, right under its gain, plus the total for your session and the average for every map.",
+    "Gold is read from the number under your inventory whenever you open it in your hideout. Gold you spend while the inventory is open is not taken off a map.",
+    "It needs the game on a 2560x1440 main screen and turns on and off together with Track gain."
   ]
 }
