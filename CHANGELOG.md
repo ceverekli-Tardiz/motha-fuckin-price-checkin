@@ -23,6 +23,12 @@ Raising it strands everyone below it, so it is edited deliberately and never as 
 
 ---
 
+## 0.77.1 — 2026-12-25
+
+- PoE2: the app no longer gets you locked out of the trade site after you start it. Expedition gem prices are now measured slowly in the background, leaving most of the search limit to your own price checks.
+- If you close the app while gem prices are being measured, it continues where it stopped the next time. It used to start over on every launch.
+- The app now sees searches made by your other trade tools on the same connection and holds its background work back when they are busy.
+
 ## 0.77.0 — 2026-12-24
 
 - PoE2: map history now shows the gold each map gave you, right under its gain, plus the total for your session and the average for every map.
