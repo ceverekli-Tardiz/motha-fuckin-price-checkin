@@ -23,6 +23,12 @@ Raising it strands everyone below it, so it is edited deliberately and never as 
 
 ---
 
+## 0.78.0 — 2026-12-25
+
+- When the trade site stops accepting searches for a while, the overlay now says so and counts down the time left, on the Search button and above the results. It used to stay on "Searching…" with no explanation.
+- The countdown is there for every item you check during the wait, and the overlay tells you when you can search again.
+- An item that could not be searched no longer reads as "No listings found".
+
 ## 0.77.1 — 2026-12-25
 
 - PoE2: the app no longer gets you locked out of the trade site after you start it. Expedition gem prices are now measured slowly in the background, leaving most of the search limit to your own price checks.
