@@ -23,6 +23,11 @@ Raising it strands everyone below it, so it is edited deliberately and never as 
 
 ---
 
+## 0.79.1 — 2026-12-28
+
+- Inventory price marks (Path of Exile 2) now recognise belts, spears and other thin items that were often missed.
+- A mark no longer flickers on and off on items it was only just recognising.
+
 ## 0.79.0 — 2026-12-28
 
 - New for Path of Exile 2: open your Inventory and uniques worth selling show their price right on their slot, no hovering and no hotkey. If nothing in there is worth selling, nothing appears.

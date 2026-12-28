@@ -1,10 +1,9 @@
 {
-  "version": "0.79.0",
+  "version": "0.79.1",
   "url": "https://github.com/ceverekli-Tardiz/motha-fuckin-price-checkin/releases/latest",
   "minimum_supported": "0.0.0",
   "notes": [
-    "New for Path of Exile 2: open your Inventory and uniques worth selling show their price right on their slot, no hovering and no hotkey. If nothing in there is worth selling, nothing appears.",
-    "You choose from what price a unique gets marked. It starts at 20 exalted.",
-    "It is off until you switch it on: Settings → Mark valuable uniques in my inventory. It works at 2560×1440 for now."
+    "Inventory price marks (Path of Exile 2) now recognise belts, spears and other thin items that were often missed.",
+    "A mark no longer flickers on and off on items it was only just recognising."
   ]
 }
