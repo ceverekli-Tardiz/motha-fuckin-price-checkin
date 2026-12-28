@@ -23,6 +23,13 @@ Raising it strands everyone below it, so it is edited deliberately and never as 
 
 ---
 
+## 0.81.0 — 2026-12-28
+
+- Tablets (Path of Exile 2): point at a tablet in your inventory and its price appears above it when it has a modifier that sells for a lot. Ordinary tablets stay quiet. It is part of the inventory marks, which you turn on in Settings.
+- Price checking a tablet now says which modifier makes it valuable and what tablets with it sell for, and searches by the two modifiers that matter most.
+- New "Find in stash" button on tablets: it copies a search text; paste it into your stash search and the tablets with the most valuable modifiers light up.
+- Inventory marks (Path of Exile 2): the mark on a unique with shifting colours, such as the ones from a Reliquary, now stays on instead of blinking. It still goes away when you close the inventory.
+
 ## 0.80.0 — 2026-12-28
 
 - Inventory marks (Path of Exile 2): a blue "Check" now appears on a unique that is usually cheap but sells for a lot when it rolls well. Press your hotkey on it before you vendor it.

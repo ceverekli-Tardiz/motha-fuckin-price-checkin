@@ -1,10 +1,10 @@
 {
-  "version": "0.80.0",
+  "version": "0.81.0",
   "url": "https://github.com/ceverekli-Tardiz/motha-fuckin-price-checkin/releases/latest",
   "minimum_supported": "0.0.0",
   "notes": [
-    "Inventory marks (Path of Exile 2): a blue \"Check\" now appears on a unique that is usually cheap but sells for a lot when it rolls well. Press your hotkey on it before you vendor it.",
-    "\"Check\" is rare on purpose. It only shows when about one in four of that unique sells for at least twice your threshold.",
-    "Ordinary tablets can no longer be marked with a price that belongs to a well-rolled one."
+    "Tablets (Path of Exile 2): point at a tablet in your inventory and its price appears above it when it has a modifier that sells for a lot. Ordinary tablets stay quiet. It is part of the inventory marks, which you turn on in Settings.",
+    "Price checking a tablet now says which modifier makes it valuable and what tablets with it sell for, and searches by the two modifiers that matter most.",
+    "New \"Find in stash\" button on tablets: it copies a search text; paste it into your stash search and the tablets with the most valuable modifiers light up."
   ]
 }
