@@ -23,6 +23,12 @@ Raising it strands everyone below it, so it is edited deliberately and never as 
 
 ---
 
+## 0.79.0 — 2026-12-28
+
+- New for Path of Exile 2: open your Inventory and uniques worth selling show their price right on their slot, no hovering and no hotkey. If nothing in there is worth selling, nothing appears.
+- You choose from what price a unique gets marked. It starts at 20 exalted.
+- It is off until you switch it on: Settings → Mark valuable uniques in my inventory. It works at 2560×1440 for now.
+
 ## 0.78.0 — 2026-12-25
 
 - When the trade site stops accepting searches for a while, the overlay now says so and counts down the time left, on the Search button and above the results. It used to stay on "Searching…" with no explanation.
