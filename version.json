@@ -1,9 +1,10 @@
 {
-  "version": "0.79.1",
+  "version": "0.80.0",
   "url": "https://github.com/ceverekli-Tardiz/motha-fuckin-price-checkin/releases/latest",
   "minimum_supported": "0.0.0",
   "notes": [
-    "Inventory price marks (Path of Exile 2) now recognise belts, spears and other thin items that were often missed.",
-    "A mark no longer flickers on and off on items it was only just recognising."
+    "Inventory marks (Path of Exile 2): a blue \"Check\" now appears on a unique that is usually cheap but sells for a lot when it rolls well. Press your hotkey on it before you vendor it.",
+    "\"Check\" is rare on purpose. It only shows when about one in four of that unique sells for at least twice your threshold.",
+    "Ordinary tablets can no longer be marked with a price that belongs to a well-rolled one."
   ]
 }

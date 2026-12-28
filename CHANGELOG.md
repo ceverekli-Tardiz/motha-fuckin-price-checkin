@@ -23,6 +23,12 @@ Raising it strands everyone below it, so it is edited deliberately and never as 
 
 ---
 
+## 0.80.0 — 2026-12-28
+
+- Inventory marks (Path of Exile 2): a blue "Check" now appears on a unique that is usually cheap but sells for a lot when it rolls well. Press your hotkey on it before you vendor it.
+- "Check" is rare on purpose. It only shows when about one in four of that unique sells for at least twice your threshold.
+- Ordinary tablets can no longer be marked with a price that belongs to a well-rolled one.
+
 ## 0.79.1 — 2026-12-28
 
 - Inventory price marks (Path of Exile 2) now recognise belts, spears and other thin items that were often missed.
