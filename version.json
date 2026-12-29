@@ -1,10 +1,10 @@
 {
-  "version": "0.81.0",
+  "version": "0.81.1",
   "url": "https://github.com/ceverekli-Tardiz/motha-fuckin-price-checkin/releases/latest",
   "minimum_supported": "0.0.0",
   "notes": [
-    "Tablets (Path of Exile 2): point at a tablet in your inventory and its price appears above it when it has a modifier that sells for a lot. Ordinary tablets stay quiet. It is part of the inventory marks, which you turn on in Settings.",
-    "Price checking a tablet now says which modifier makes it valuable and what tablets with it sell for, and searches by the two modifiers that matter most.",
-    "New \"Find in stash\" button on tablets: it copies a search text; paste it into your stash search and the tablets with the most valuable modifiers light up."
+    "Tablets (Path of Exile 2): searching by experience, item rarity, an additional Essence or Abyss, longer Delirium fog or several Expedition modifiers now finds results. Ticking them used to find nothing.",
+    "A tablet with four modifiers no longer claims to have empty modifier slots.",
+    "\"Find in stash\" no longer lights up ordinary Abyss tablets that only spawn more monsters."
   ]
 }

@@ -23,6 +23,12 @@ Raising it strands everyone below it, so it is edited deliberately and never as 
 
 ---
 
+## 0.81.1 — 2026-12-29
+
+- Tablets (Path of Exile 2): searching by experience, item rarity, an additional Essence or Abyss, longer Delirium fog or several Expedition modifiers now finds results. Ticking them used to find nothing.
+- A tablet with four modifiers no longer claims to have empty modifier slots.
+- "Find in stash" no longer lights up ordinary Abyss tablets that only spawn more monsters.
+
 ## 0.81.0 — 2026-12-28
 
 - Tablets (Path of Exile 2): point at a tablet in your inventory and its price appears above it when it has a modifier that sells for a lot. Ordinary tablets stay quiet. It is part of the inventory marks, which you turn on in Settings.
