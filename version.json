@@ -1,10 +1,8 @@
 {
-  "version": "0.81.1",
+  "version": "0.82.0",
   "url": "https://github.com/ceverekli-Tardiz/motha-fuckin-price-checkin/releases/latest",
   "minimum_supported": "0.0.0",
   "notes": [
-    "Tablets (Path of Exile 2): searching by experience, item rarity, an additional Essence or Abyss, longer Delirium fog or several Expedition modifiers now finds results. Ticking them used to find nothing.",
-    "A tablet with four modifiers no longer claims to have empty modifier slots.",
-    "\"Find in stash\" no longer lights up ordinary Abyss tablets that only spawn more monsters."
+    "Path of Exile 2 items now offer \"total to Attributes\": Strength, Dexterity and Intelligence added together, so you can search for the total instead of one attribute."
   ]
 }

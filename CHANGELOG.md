@@ -23,6 +23,10 @@ Raising it strands everyone below it, so it is edited deliberately and never as 
 
 ---
 
+## 0.82.0 — 2026-12-30
+
+- Path of Exile 2 items now offer "total to Attributes": Strength, Dexterity and Intelligence added together, so you can search for the total instead of one attribute.
+
 ## 0.81.1 — 2026-12-29
 
 - Tablets (Path of Exile 2): searching by experience, item rarity, an additional Essence or Abyss, longer Delirium fog or several Expedition modifiers now finds results. Ticking them used to find nothing.
